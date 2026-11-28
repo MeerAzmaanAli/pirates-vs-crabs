@@ -1,0 +1,31 @@
+{
+  "id": "pirates-vs-crabs",
+  "name": "Pirates vs Crabs",
+  "category": "Games",
+  "summary": "Plants vs. Zombies-inspired lane-defense game where pirates defend their ship from invading crabs.",
+  "description": "Command a crew of pirates on your ship's deck and fend off waves of invading crabs in this Plants vs. Zombies-inspired lane-defense strategy game. Earn gold over time to deploy Harpoon Pirates, Hiding Pirates, Cannon Pirates, and defensive Barrels across 4 progressively challenging levels.",
+  "status": "stable",
+  "platforms": [
+    "web"
+  ],
+  "tags": [
+    "Phaser 3",
+    "JavaScript",
+    "Vite",
+    "HTML5",
+    "Tower Defense"
+  ],
+  "icon": {
+    "glyph": "gamepad",
+    "tone": "red"
+  },
+  "links": {
+    "launch": "https://meerazmaanali.github.io/pirates-vs-crabs/",
+    "download": "",
+    "github": "https://github.com/MeerAzmaanAli/pirates-vs-crabs",
+    "docs": ""
+  },
+  "showSource": true,
+  "featured": false,
+  "order": 1
+}
